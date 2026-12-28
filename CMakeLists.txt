@@ -17,7 +17,9 @@ qt_add_qml_module(appMouseUITextAngle
     URI MouseUITextAngle
     QML_FILES
     Main.qml
+    AdminConfig.json
     SOURCES Options.hpp
+    ipositions.h
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
